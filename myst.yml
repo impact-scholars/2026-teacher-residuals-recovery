@@ -1,7 +1,4 @@
 version: 1
-extends:
-- https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.2.0/nexus.yml
-- https://raw.githubusercontent.com/impact-scholars/isp-actions-config/v0.2.0/isp-micropublication-2025.yml
 
 project:
   id: isp-2026-teacher-residuals-recovery
@@ -9,6 +6,8 @@ project:
   github: https://github.com/impact-scholars/2026-teacher-residuals-recovery
   options:
     youtube: https://youtu.be/GHNo40Xe5J0?t=3600
+    oaktree-sapling:
+      edition: isp-micropublication-2025
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/GHNo40Xe5J0?t=3600
